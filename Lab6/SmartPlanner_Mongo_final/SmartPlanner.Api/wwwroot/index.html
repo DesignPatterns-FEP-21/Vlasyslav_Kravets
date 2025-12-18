@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SmartPlanner — Planner & Weather</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">☁️</div>
+      <div>
+        <h1>SmartPlanner</h1>
+        <p class="muted">Плани, погода та активності</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <label for="userId">userId</label>
+      <input id="userId" placeholder="введи userId" />
+      <label for="city">Місто</label>
+      <select id="city">
+        <option value="Kyiv">Київ</option>
+        <option value="Lviv">Львів</option>
+        <option value="Odesa">Одеса</option>
+        <option value="Other">Інше</option>
+      </select>
+      <button id="btnLoad">Завантажити поточний план</button>
+      <button id="btnRefresh" class="primary">Згенерувати новий план</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="panel">
+      <h2>Поточна погода</h2>
+      <div id="weatherLine" class="weather-line">—</div>
+
+      <h3>Активності</h3>
+      <ul id="activities" class="activities"></ul>
+
+      <div class="panel-actions">
+        <button id="btnSaveHistory">Зберегти в історію</button>
+        <button id="btnShowHistory">Показати історію</button>
+      </div>
+    </section>
+
+    <aside class="panel small">
+      <h3>Деталі плану</h3>
+      <pre id="planRaw" class="raw">Тут буде JSON плану</pre>
+    </aside>
+  </main>
+
+  <div id="historyModal" class="modal hidden">
+    <div class="modal-body">
+      <h3>Історія планів</h3>
+      <button id="closeHistory" class="close">✕</button>
+      <ul id="historyList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

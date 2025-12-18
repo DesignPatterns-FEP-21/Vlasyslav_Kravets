@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "eVzRKf94M/qBspnxecUtrIN3nF1yzzdRpMUPiIoZVmc=",
+  "Source": "SmartDevice.Curtains",
+  "BasePath": "_content/SmartDevice.Curtains",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

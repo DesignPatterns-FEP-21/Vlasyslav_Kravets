@@ -1,0 +1,40 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/DronePatternsLab.Api/app.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\app.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1476"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo=\u0022"},{"Name":"Last-Modified","Value":"Sun, 07 Dec 2025 20:16:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DronePatternsLab.Api/app.juyt3xfkny.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\app.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"juyt3xfkny"},{"Name":"integrity","Value":"sha256-VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo="},{"Name":"label","Value":"_content/DronePatternsLab.Api/app.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1476"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo=\u0022"},{"Name":"Last-Modified","Value":"Sun, 07 Dec 2025 20:16:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DronePatternsLab.Api/index.9yxpmnlavx.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9yxpmnlavx"},{"Name":"integrity","Value":"sha256-3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI="},{"Name":"label","Value":"_content/DronePatternsLab.Api/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1099"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00223yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI=\u0022"},{"Name":"Last-Modified","Value":"Sun, 07 Dec 2025 20:16:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DronePatternsLab.Api/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1099"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00223yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI=\u0022"},{"Name":"Last-Modified","Value":"Sun, 07 Dec 2025 20:16:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DronePatternsLab.Api/style.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\style.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-JzyeALlC1svm\u002BOhnV7qmPwW\u002B2MNAaMKQTuxvRSgxJdo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"743"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022JzyeALlC1svm\u002BOhnV7qmPwW\u002B2MNAaMKQTuxvRSgxJdo=\u0022"},{"Name":"Last-Modified","Value":"Sun, 07 Dec 2025 20:16:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/DronePatternsLab.Api/style.ps5yygh3ts.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\style.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ps5yygh3ts"},{"Name":"integrity","Value":"sha256-JzyeALlC1svm\u002BOhnV7qmPwW\u002B2MNAaMKQTuxvRSgxJdo="},{"Name":"label","Value":"_content/DronePatternsLab.Api/style.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"743"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022JzyeALlC1svm\u002BOhnV7qmPwW\u002B2MNAaMKQTuxvRSgxJdo=\u0022"},{"Name":"Last-Modified","Value":"Sun, 07 Dec 2025 20:16:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

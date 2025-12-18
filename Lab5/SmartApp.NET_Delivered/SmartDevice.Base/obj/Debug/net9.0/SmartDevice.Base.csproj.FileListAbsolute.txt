@@ -1,0 +1,12 @@
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/bin/Debug/net9.0/SmartDevice.Base.deps.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/bin/Debug/net9.0/SmartDevice.Base.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/bin/Debug/net9.0/SmartDevice.Base.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/SmartDevice.Base.GeneratedMSBuildEditorConfig.editorconfig
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/SmartDevice.Base.AssemblyInfoInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/SmartDevice.Base.AssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/SmartDevice.Base.csproj.CoreCompileInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/SmartDevice.Base.sourcelink.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/SmartDevice.Base.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/refint/SmartDevice.Base.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/SmartDevice.Base.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Base/obj/Debug/net9.0/ref/SmartDevice.Base.dll

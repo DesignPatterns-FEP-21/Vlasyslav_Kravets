@@ -1,0 +1,75 @@
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.staticwebassets.endpoints.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.exe
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.deps.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.runtimeconfig.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.pdb
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Core.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Core.pdb
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.csproj.AssemblyReference.cache
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/rpswa.dswa.cache.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.AssemblyInfoInputs.cache
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.AssemblyInfo.cs
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.csproj.CoreCompileInputs.cache
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/rjimswa.dswa.cache.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/scopedcss/bundle/DronePatternsLab.Api.styles.css
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.build.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.build.json.cache
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.development.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.upToDateCheck.txt
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePat.B98887A7.Up2Date
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/refint/DronePatternsLab.Api.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.pdb
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.genruntimeconfig.cache
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/ref/DronePatternsLab.Api.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/Microsoft.OpenApi.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.MvcApplicationPartsAssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.staticwebassets.endpoints.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.deps.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.runtimeconfig.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Core.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Core.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.csproj.AssemblyReference.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.GeneratedMSBuildEditorConfig.editorconfig
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.AssemblyInfoInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.AssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.csproj.CoreCompileInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.MvcApplicationPartsAssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.MvcApplicationPartsAssemblyInfo.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.sourcelink.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/scopedcss/bundle/DronePatternsLab.Api.styles.css
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.build.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.development.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets/msbuild.DronePatternsLab.Api.Microsoft.AspNetCore.StaticWebAssets.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets/msbuild.DronePatternsLab.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets/msbuild.build.DronePatternsLab.Api.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.DronePatternsLab.Api.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.DronePatternsLab.Api.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/staticwebassets.pack.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePat.B98887A7.Up2Date
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/refint/DronePatternsLab.Api.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/DronePatternsLab.Api.genruntimeconfig.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/ref/DronePatternsLab.Api.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/bin/Debug/net9.0/DronePatternsLab.Api.staticwebassets.runtime.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/8aa8l01cqu-juyt3xfkny.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/tirbb5g2oj-9yxpmnlavx.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/3t8hxaug64-ps5yygh3ts.gz

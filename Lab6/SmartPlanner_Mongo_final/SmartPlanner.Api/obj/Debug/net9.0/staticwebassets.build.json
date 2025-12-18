@@ -1,0 +1,2402 @@
+{
+  "Version": 1,
+  "Hash": "QnmUpT3sfVn7aK6xmZ/3f6k92fNFiUE5q1QKN/pnFDQ=",
+  "Source": "SmartPlanner.Api",
+  "BasePath": "_content/SmartPlanner.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "SmartPlanner.Api/wwwroot",
+      "Source": "SmartPlanner.Api",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8gilqeazhe-5ipweew5fc.gz",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "assets/cloud2#[.{fingerprint=5ipweew5fc}]?.svg.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud2.svg",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud2.svg"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8sy5l3g2vd-5ipweew5fc.gz",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "assets/bg#[.{fingerprint=5ipweew5fc}]?.svg.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/bg.svg",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/bg.svg"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/bos8qd9qpg-ahtp7yljjg.gz",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "script#[.{fingerprint=ahtp7yljjg}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/script.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "25j0op6hqx",
+      "Integrity": "5hzsjmlxY2pQN5swM10PLGXgOf6yjJcOht20XnLDBcA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/script.js"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/f36n29hx2k-gjjm0u3kom.gz",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "styles#[.{fingerprint=gjjm0u3kom}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/styles.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "gpddahldhx",
+      "Integrity": "XLumn21aP77J00zpLekTh+LeMrYfhmoWLgkcAg9RQdo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/styles.css"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/m87qftubrp-5ipweew5fc.gz",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "assets/cloud1#[.{fingerprint=5ipweew5fc}]?.svg.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud1.svg",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud1.svg"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/whz5qf5heu-vmh9emiepm.gz",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "index#[.{fingerprint=vmh9emiepm}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "mzyru9qwee",
+      "Integrity": "HtTFoG28dk2C1R0exL1AfHzg8qrDYK7YrnELXWeCkkc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/index.html"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/yh33korlcb-5ipweew5fc.gz",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "assets/loader#[.{fingerprint=5ipweew5fc}]?.svg.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/loader.svg",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/loader.svg"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/bg.svg",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "assets/bg#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/bg.svg"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud1.svg",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "assets/cloud1#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/cloud1.svg"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud2.svg",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "assets/cloud2#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/cloud2.svg"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/loader.svg",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "assets/loader#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/assets/loader.svg"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/index.html",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "vmh9emiepm",
+      "Integrity": "ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/script.js",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "script#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ahtp7yljjg",
+      "Integrity": "fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/script.js"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/styles.css",
+      "SourceId": "SmartPlanner.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/",
+      "BasePath": "_content/SmartPlanner.Api",
+      "RelativePath": "styles#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gjjm0u3kom",
+      "Integrity": "lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/styles.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "assets/bg.5ipweew5fc.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8sy5l3g2vd-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/bg.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/bg.5ipweew5fc.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/bg.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/bg.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/bg.5ipweew5fc.svg.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8sy5l3g2vd-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/bg.svg.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/bg.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8sy5l3g2vd-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/bg.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/bg.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/bg.svg.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8sy5l3g2vd-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud1.5ipweew5fc.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/m87qftubrp-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:46:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/cloud1.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud1.5ipweew5fc.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud1.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:46:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/cloud1.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud1.5ipweew5fc.svg.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/m87qftubrp-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:46:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/cloud1.svg.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud1.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/m87qftubrp-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:46:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud1.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud1.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:46:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud1.svg.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/m87qftubrp-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:46:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud2.5ipweew5fc.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8gilqeazhe-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/cloud2.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud2.5ipweew5fc.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud2.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/cloud2.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud2.5ipweew5fc.svg.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8gilqeazhe-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/cloud2.svg.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud2.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8gilqeazhe-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud2.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud2.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/cloud2.svg.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8gilqeazhe-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/loader.5ipweew5fc.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/yh33korlcb-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/loader.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/loader.5ipweew5fc.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/loader.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/loader.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/loader.5ipweew5fc.svg.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/yh33korlcb-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/loader.svg.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/loader.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/yh33korlcb-5ipweew5fc.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "1.000000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/loader.svg",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/loader.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/loader.svg.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/yh33korlcb-5ipweew5fc.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 20:47:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/whz5qf5heu-vmh9emiepm.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001111111111"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "899"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HtTFoG28dk2C1R0exL1AfHzg8qrDYK7YrnELXWeCkkc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 22:00:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 22:00:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/whz5qf5heu-vmh9emiepm.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "899"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HtTFoG28dk2C1R0exL1AfHzg8qrDYK7YrnELXWeCkkc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 22:00:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HtTFoG28dk2C1R0exL1AfHzg8qrDYK7YrnELXWeCkkc="
+        }
+      ]
+    },
+    {
+      "Route": "index.vmh9emiepm.html",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/whz5qf5heu-vmh9emiepm.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001111111111"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "899"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HtTFoG28dk2C1R0exL1AfHzg8qrDYK7YrnELXWeCkkc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 22:00:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vmh9emiepm"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98="
+        }
+      ]
+    },
+    {
+      "Route": "index.vmh9emiepm.html",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 22:00:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vmh9emiepm"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ebiAUE8hMjj9nSr00uImOjFNsPWDuOeJl0+A6Cwfi98="
+        }
+      ]
+    },
+    {
+      "Route": "index.vmh9emiepm.html.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/whz5qf5heu-vmh9emiepm.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "899"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HtTFoG28dk2C1R0exL1AfHzg8qrDYK7YrnELXWeCkkc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 22:00:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vmh9emiepm"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HtTFoG28dk2C1R0exL1AfHzg8qrDYK7YrnELXWeCkkc="
+        }
+      ]
+    },
+    {
+      "Route": "script.ahtp7yljjg.js",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/bos8qd9qpg-ahtp7yljjg.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000395100751"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2530"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5hzsjmlxY2pQN5swM10PLGXgOf6yjJcOht20XnLDBcA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ahtp7yljjg"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg="
+        }
+      ]
+    },
+    {
+      "Route": "script.ahtp7yljjg.js",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7131"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ahtp7yljjg"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg="
+        }
+      ]
+    },
+    {
+      "Route": "script.ahtp7yljjg.js.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/bos8qd9qpg-ahtp7yljjg.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2530"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5hzsjmlxY2pQN5swM10PLGXgOf6yjJcOht20XnLDBcA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ahtp7yljjg"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5hzsjmlxY2pQN5swM10PLGXgOf6yjJcOht20XnLDBcA="
+        }
+      ]
+    },
+    {
+      "Route": "script.js",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/bos8qd9qpg-ahtp7yljjg.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000395100751"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2530"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5hzsjmlxY2pQN5swM10PLGXgOf6yjJcOht20XnLDBcA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg="
+        }
+      ]
+    },
+    {
+      "Route": "script.js",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7131"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fqDt0ra4e40k9HAqtEIZ9bzgNGXS3LMg2ZgS5I63lbg="
+        }
+      ]
+    },
+    {
+      "Route": "script.js.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/bos8qd9qpg-ahtp7yljjg.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2530"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5hzsjmlxY2pQN5swM10PLGXgOf6yjJcOht20XnLDBcA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5hzsjmlxY2pQN5swM10PLGXgOf6yjJcOht20XnLDBcA="
+        }
+      ]
+    },
+    {
+      "Route": "styles.css",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/f36n29hx2k-gjjm0u3kom.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000977517107"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1022"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XLumn21aP77J00zpLekTh+LeMrYfhmoWLgkcAg9RQdo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g="
+        }
+      ]
+    },
+    {
+      "Route": "styles.css",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2519"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g="
+        }
+      ]
+    },
+    {
+      "Route": "styles.css.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/f36n29hx2k-gjjm0u3kom.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1022"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XLumn21aP77J00zpLekTh+LeMrYfhmoWLgkcAg9RQdo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XLumn21aP77J00zpLekTh+LeMrYfhmoWLgkcAg9RQdo="
+        }
+      ]
+    },
+    {
+      "Route": "styles.gjjm0u3kom.css",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/f36n29hx2k-gjjm0u3kom.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000977517107"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1022"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XLumn21aP77J00zpLekTh+LeMrYfhmoWLgkcAg9RQdo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gjjm0u3kom"
+        },
+        {
+          "Name": "label",
+          "Value": "styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g="
+        }
+      ]
+    },
+    {
+      "Route": "styles.gjjm0u3kom.css",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2519"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gjjm0u3kom"
+        },
+        {
+          "Name": "label",
+          "Value": "styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lIu2C0Vs79qYwP4uvjVA+vtO/JEPNJoCaBUCofry50g="
+        }
+      ]
+    },
+    {
+      "Route": "styles.gjjm0u3kom.css.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/f36n29hx2k-gjjm0u3kom.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1022"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XLumn21aP77J00zpLekTh+LeMrYfhmoWLgkcAg9RQdo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 21:28:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gjjm0u3kom"
+        },
+        {
+          "Name": "label",
+          "Value": "styles.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XLumn21aP77J00zpLekTh+LeMrYfhmoWLgkcAg9RQdo="
+        }
+      ]
+    }
+  ]
+}

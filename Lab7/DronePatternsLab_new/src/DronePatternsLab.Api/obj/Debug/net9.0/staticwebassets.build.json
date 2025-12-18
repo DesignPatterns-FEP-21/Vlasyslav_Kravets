@@ -1,0 +1,1042 @@
+{
+  "Version": 1,
+  "Hash": "TB0ieTMr8m88DEkI0C21insaedOBCRr/e99eqM9RGnQ=",
+  "Source": "DronePatternsLab.Api",
+  "BasePath": "_content/DronePatternsLab.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "DronePatternsLab.Api/wwwroot",
+      "Source": "DronePatternsLab.Api",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/",
+      "BasePath": "_content/DronePatternsLab.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/3t8hxaug64-ps5yygh3ts.gz",
+      "SourceId": "DronePatternsLab.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/DronePatternsLab.Api",
+      "RelativePath": "style#[.{fingerprint=ps5yygh3ts}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tgpo91fvod",
+      "Integrity": "E2yl45RtTvK7wBpYZKF/eZcXDdwgv/s16wdjWX39a94=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/style.css"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/8aa8l01cqu-juyt3xfkny.gz",
+      "SourceId": "DronePatternsLab.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/DronePatternsLab.Api",
+      "RelativePath": "app#[.{fingerprint=juyt3xfkny}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/app.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "dfezp5gh38",
+      "Integrity": "N5+6vExhRZ+1+Wx8IH3gHu99nOgRauzYGvkEnh/MjXY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/app.js"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/tirbb5g2oj-9yxpmnlavx.gz",
+      "SourceId": "DronePatternsLab.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/DronePatternsLab.Api",
+      "RelativePath": "index#[.{fingerprint=9yxpmnlavx}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "0rn8di3wd6",
+      "Integrity": "xPDy7oRN87aSXB3CHMGER/o5FJVSKFEeKPbmYpEzlJU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/index.html"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/app.js",
+      "SourceId": "DronePatternsLab.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/",
+      "BasePath": "_content/DronePatternsLab.Api",
+      "RelativePath": "app#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "juyt3xfkny",
+      "Integrity": "VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/app.js"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/index.html",
+      "SourceId": "DronePatternsLab.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/",
+      "BasePath": "_content/DronePatternsLab.Api",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9yxpmnlavx",
+      "Integrity": "3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/style.css",
+      "SourceId": "DronePatternsLab.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/",
+      "BasePath": "_content/DronePatternsLab.Api",
+      "RelativePath": "style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ps5yygh3ts",
+      "Integrity": "JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/style.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "app.js",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/8aa8l01cqu-juyt3xfkny.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001494768311"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "668"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"N5+6vExhRZ+1+Wx8IH3gHu99nOgRauzYGvkEnh/MjXY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo="
+        }
+      ]
+    },
+    {
+      "Route": "app.js",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1476"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo="
+        }
+      ]
+    },
+    {
+      "Route": "app.js.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/8aa8l01cqu-juyt3xfkny.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "668"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"N5+6vExhRZ+1+Wx8IH3gHu99nOgRauzYGvkEnh/MjXY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-N5+6vExhRZ+1+Wx8IH3gHu99nOgRauzYGvkEnh/MjXY="
+        }
+      ]
+    },
+    {
+      "Route": "app.juyt3xfkny.js",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/8aa8l01cqu-juyt3xfkny.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001494768311"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "668"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"N5+6vExhRZ+1+Wx8IH3gHu99nOgRauzYGvkEnh/MjXY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "juyt3xfkny"
+        },
+        {
+          "Name": "label",
+          "Value": "app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo="
+        }
+      ]
+    },
+    {
+      "Route": "app.juyt3xfkny.js",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1476"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "juyt3xfkny"
+        },
+        {
+          "Name": "label",
+          "Value": "app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VbMQbs2oGOmutYTnyI8LYcHngbAqIQKiFCz7BEAKddo="
+        }
+      ]
+    },
+    {
+      "Route": "app.juyt3xfkny.js.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/8aa8l01cqu-juyt3xfkny.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "668"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"N5+6vExhRZ+1+Wx8IH3gHu99nOgRauzYGvkEnh/MjXY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "juyt3xfkny"
+        },
+        {
+          "Name": "label",
+          "Value": "app.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-N5+6vExhRZ+1+Wx8IH3gHu99nOgRauzYGvkEnh/MjXY="
+        }
+      ]
+    },
+    {
+      "Route": "index.9yxpmnlavx.html",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/tirbb5g2oj-9yxpmnlavx.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001883239171"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "530"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xPDy7oRN87aSXB3CHMGER/o5FJVSKFEeKPbmYpEzlJU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9yxpmnlavx"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI="
+        }
+      ]
+    },
+    {
+      "Route": "index.9yxpmnlavx.html",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1099"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9yxpmnlavx"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI="
+        }
+      ]
+    },
+    {
+      "Route": "index.9yxpmnlavx.html.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/tirbb5g2oj-9yxpmnlavx.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "530"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xPDy7oRN87aSXB3CHMGER/o5FJVSKFEeKPbmYpEzlJU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9yxpmnlavx"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xPDy7oRN87aSXB3CHMGER/o5FJVSKFEeKPbmYpEzlJU="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/tirbb5g2oj-9yxpmnlavx.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001883239171"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "530"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xPDy7oRN87aSXB3CHMGER/o5FJVSKFEeKPbmYpEzlJU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1099"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3yWXHX4tAUaiYZjEa6t0RVo2zP9tLL6opjyJ9fdFFvI="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/tirbb5g2oj-9yxpmnlavx.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "530"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xPDy7oRN87aSXB3CHMGER/o5FJVSKFEeKPbmYpEzlJU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xPDy7oRN87aSXB3CHMGER/o5FJVSKFEeKPbmYpEzlJU="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/3t8hxaug64-ps5yygh3ts.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002849002849"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "350"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E2yl45RtTvK7wBpYZKF/eZcXDdwgv/s16wdjWX39a94=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "743"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo="
+        }
+      ]
+    },
+    {
+      "Route": "style.css.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/3t8hxaug64-ps5yygh3ts.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E2yl45RtTvK7wBpYZKF/eZcXDdwgv/s16wdjWX39a94=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-E2yl45RtTvK7wBpYZKF/eZcXDdwgv/s16wdjWX39a94="
+        }
+      ]
+    },
+    {
+      "Route": "style.ps5yygh3ts.css",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/3t8hxaug64-ps5yygh3ts.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002849002849"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "350"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E2yl45RtTvK7wBpYZKF/eZcXDdwgv/s16wdjWX39a94=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ps5yygh3ts"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo="
+        }
+      ]
+    },
+    {
+      "Route": "style.ps5yygh3ts.css",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "743"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ps5yygh3ts"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JzyeALlC1svm+OhnV7qmPwW+2MNAaMKQTuxvRSgxJdo="
+        }
+      ]
+    },
+    {
+      "Route": "style.ps5yygh3ts.css.gz",
+      "AssetFile": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/obj/Debug/net9.0/compressed/3t8hxaug64-ps5yygh3ts.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E2yl45RtTvK7wBpYZKF/eZcXDdwgv/s16wdjWX39a94=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Dec 2025 20:16:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ps5yygh3ts"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-E2yl45RtTvK7wBpYZKF/eZcXDdwgv/s16wdjWX39a94="
+        }
+      ]
+    }
+  ]
+}

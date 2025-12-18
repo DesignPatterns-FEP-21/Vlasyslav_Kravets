@@ -1,0 +1,15 @@
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/bin/Debug/net9.0/Lab1
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/bin/Debug/net9.0/Lab1.deps.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/bin/Debug/net9.0/Lab1.runtimeconfig.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/bin/Debug/net9.0/Lab1.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/bin/Debug/net9.0/Lab1.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/Lab1.GeneratedMSBuildEditorConfig.editorconfig
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/Lab1.AssemblyInfoInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/Lab1.AssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/Lab1.csproj.CoreCompileInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/Lab1.sourcelink.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/Lab1.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/refint/Lab1.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/Lab1.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/Lab1.genruntimeconfig.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab1/obj/Debug/net9.0/ref/Lab1.dll

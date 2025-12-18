@@ -1,0 +1,11 @@
+{
+  "operators": [
+    { "ID": 0, "Name": "Kyivstar", "TalkingCharge": 0.5, "MessageCost": 0.2, "NetworkCharge": 0.1, "DiscountRate": 20 },
+    { "ID": 1, "Name": "Vodafone", "TalkingCharge": 0.4, "MessageCost": 0.15, "NetworkCharge": 0.08, "DiscountRate": 15 }
+  ],
+  "customers": [
+    { "ID": 0, "Name": "Vlad", "Age": 19, "OperatorID": 0, "BillLimit": 50 },
+    { "ID": 1, "Name": "Ivan", "Age": 65, "OperatorID": 1, "BillLimit": 40 },
+    { "ID": 2, "Name": "Uliana", "Age": 17, "OperatorID": 1, "BillLimit": 30}
+  ]
+}

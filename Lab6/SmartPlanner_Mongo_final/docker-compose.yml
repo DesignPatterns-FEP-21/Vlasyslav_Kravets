@@ -1,0 +1,48 @@
+services:
+
+  mongo:
+    image: mongo:7
+    container_name: smartplanner_mongo
+    restart: always
+    command: ["mongod", "--bind_ip_all"]   # ❗ без --auth
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: smartplanner
+    volumes:
+      - mongo_data:/data/db
+
+  mongo-express:
+    image: mongo-express
+    container_name: smartplanner_mongo_express
+    restart: always
+    ports:
+      - "8082:8081"
+    environment:
+      ME_CONFIG_MONGODB_SERVER: mongo
+      ME_CONFIG_MONGODB_PORT: 27017
+      ME_CONFIG_MONGODB_ENABLE_ADMIN: "true"
+      ME_CONFIG_MONGODB_AUTH_USERNAME: ""
+      ME_CONFIG_MONGODB_AUTH_PASSWORD: ""
+      ME_CONFIG_BASICAUTH: "false"         # ❗ без логіну на веб-інтерфейсі
+    depends_on:
+      - mongo
+
+  smartplanner-api:
+    build:
+      context: .
+      dockerfile: SmartPlanner.Api/Dockerfile
+    container_name: smartplanner_api
+    restart: always
+    depends_on:
+      - mongo
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_URLS: http://0.0.0.0:1000
+      ASPNETCORE_ENVIRONMENT: Development
+      MongoDbSettings__ConnectionString: "mongodb://mongo:27017"
+      MongoDbSettings__DatabaseName: smartplanner
+
+volumes:
+  mongo_data:

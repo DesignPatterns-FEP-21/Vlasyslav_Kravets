@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SmartApp Control Panel</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header><h1>SmartApp — Панель керування</h1></header>
+  <main>
+    <section class="device">
+      <h2>🔊 Колонка (Speaker)</h2>
+      <div class="controls">
+        <button onclick="power('speaker','on')">Увімкнути</button>
+        <button onclick="power('speaker','off')">Вимкнути</button>
+        <input id="vol" type="number" min="0" max="100" value="50"><button onclick="setVolume()">Встановити гучність</button>
+      </div>
+    </section>
+
+    <section class="device">
+      <h2>💡 Світло (Light)</h2>
+      <div class="controls">
+        <button onclick="power('light','on')">Увімкнути</button>
+        <button onclick="power('light','off')">Вимкнути</button>
+        <input id="bright" type="number" min="0" max="100" value="50"><button onclick="setBrightness()">Встановити яскравість</button>
+      </div>
+    </section>
+
+    <section class="device">
+      <h2>🪟 Штори (Curtains)</h2>
+      <div class="controls">
+        <button onclick="power('curtains','on')">Увімкнути</button>
+        <button onclick="power('curtains','off')">Вимкнути</button>
+        <input id="pos" type="number" min="0" max="100" value="0"><button onclick="setPosition()">Встановити позицію</button>
+      </div>
+    </section>
+
+    <section class="status">
+      <h3>Статуси</h3>
+      <pre id="status">Завантаження...</pre>
+      <button onclick="refreshStatus()">Оновити статуси</button>
+    </section>
+  </main>
+  <script src="/js/script.js"></script>
+</body>
+</html>

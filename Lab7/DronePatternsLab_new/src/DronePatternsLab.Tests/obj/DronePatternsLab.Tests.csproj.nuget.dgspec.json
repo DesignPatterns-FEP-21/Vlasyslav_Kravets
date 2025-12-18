@@ -1,0 +1,161 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Tests/DronePatternsLab.Tests.csproj": {}
+  },
+  "projects": {
+    "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/DronePatternsLab.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/DronePatternsLab.Core.csproj",
+        "projectName": "DronePatternsLab.Core",
+        "projectPath": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/DronePatternsLab.Core.csproj",
+        "packagesPath": "/home/vladyslav/.nuget/packages/",
+        "outputPath": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vladyslav/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/lib/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.109/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Tests/DronePatternsLab.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Tests/DronePatternsLab.Tests.csproj",
+        "projectName": "DronePatternsLab.Tests",
+        "projectPath": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Tests/DronePatternsLab.Tests.csproj",
+        "packagesPath": "/home/vladyslav/.nuget/packages/",
+        "outputPath": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vladyslav/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/lib/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/DronePatternsLab.Core.csproj": {
+                "projectPath": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/DronePatternsLab.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.8.0, )"
+            },
+            "Moq": {
+              "target": "Package",
+              "version": "[4.18.4, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.4.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.4.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.19, 8.0.19]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.19, 8.0.19]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.109/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

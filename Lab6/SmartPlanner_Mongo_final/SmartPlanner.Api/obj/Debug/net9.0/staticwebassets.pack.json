@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/bg.svg",
+      "PackagePath": "staticwebassets/assets/bg.svg"
+    },
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud1.svg",
+      "PackagePath": "staticwebassets/assets/cloud1.svg"
+    },
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/cloud2.svg",
+      "PackagePath": "staticwebassets/assets/cloud2.svg"
+    },
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/assets/loader.svg",
+      "PackagePath": "staticwebassets/assets/loader.svg"
+    },
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/script.js",
+      "PackagePath": "staticwebassets/script.js"
+    },
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/wwwroot/styles.css",
+      "PackagePath": "staticwebassets/styles.css"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.SmartPlanner.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.SmartPlanner.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.SmartPlanner.Api.props",
+      "PackagePath": "build\\SmartPlanner.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.SmartPlanner.Api.props",
+      "PackagePath": "buildMultiTargeting\\SmartPlanner.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.SmartPlanner.Api.props",
+      "PackagePath": "buildTransitive\\SmartPlanner.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Drone Patterns UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Drone Patterns</h1>
+
+    <div class="form">
+        <h2>Створити новий патерн</h2>
+
+        <label>Назва</label>
+        <input id="name">
+
+        <label>Тип</label>
+        <select id="type">
+            <option value="line">Line</option>
+            <option value="circle">Circle</option>
+            <option value="zigzag">ZigZag</option>
+        </select>
+
+        <label>Швидкість</label>
+        <input id="speed" type="number" value="5">
+
+        <label>Радіус</label>
+        <input id="radius" type="number" value="10">
+
+        <label>Кількість точок</label>
+        <input id="points" type="number" value="5">
+
+        <button onclick="createPattern()">Створити</button>
+    </div>
+
+    <h2>Список патернів</h2>
+    <div id="patterns" class="list"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

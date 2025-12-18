@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartDevice.Base", "SmartDevice.Base\SmartDevice.Base.csproj", "{00B710F9-C76E-4AE1-BCEB-B30CDFBC61E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartDevice.Light", "SmartDevice.Light\SmartDevice.Light.csproj", "{9FE9A11D-6245-4744-9012-44279FFE64EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartDevice.Speaker", "SmartDevice.Speaker\SmartDevice.Speaker.csproj", "{E42C9571-6CB7-4657-9053-0F4D6A27EF00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartDevice.Curtains", "SmartDevice.Curtains\SmartDevice.Curtains.csproj", "{B9A08CBF-24DF-4A9F-B02B-94950419180C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartApp.Web", "SmartApp.Web\SmartApp.Web.csproj", "{9DB0CDE8-B0E5-4BDE-93C5-8B14981D64FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartApp.Tests", "SmartApp.Tests\SmartApp.Tests.csproj", "{CC62C4E7-EDF5-499A-A84F-F0266872E138}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00B710F9-C76E-4AE1-BCEB-B30CDFBC61E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00B710F9-C76E-4AE1-BCEB-B30CDFBC61E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00B710F9-C76E-4AE1-BCEB-B30CDFBC61E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00B710F9-C76E-4AE1-BCEB-B30CDFBC61E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FE9A11D-6245-4744-9012-44279FFE64EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FE9A11D-6245-4744-9012-44279FFE64EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FE9A11D-6245-4744-9012-44279FFE64EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FE9A11D-6245-4744-9012-44279FFE64EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E42C9571-6CB7-4657-9053-0F4D6A27EF00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E42C9571-6CB7-4657-9053-0F4D6A27EF00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E42C9571-6CB7-4657-9053-0F4D6A27EF00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E42C9571-6CB7-4657-9053-0F4D6A27EF00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9A08CBF-24DF-4A9F-B02B-94950419180C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9A08CBF-24DF-4A9F-B02B-94950419180C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9A08CBF-24DF-4A9F-B02B-94950419180C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9A08CBF-24DF-4A9F-B02B-94950419180C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9DB0CDE8-B0E5-4BDE-93C5-8B14981D64FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DB0CDE8-B0E5-4BDE-93C5-8B14981D64FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DB0CDE8-B0E5-4BDE-93C5-8B14981D64FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DB0CDE8-B0E5-4BDE-93C5-8B14981D64FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC62C4E7-EDF5-499A-A84F-F0266872E138}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC62C4E7-EDF5-499A-A84F-F0266872E138}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC62C4E7-EDF5-499A-A84F-F0266872E138}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC62C4E7-EDF5-499A-A84F-F0266872E138}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

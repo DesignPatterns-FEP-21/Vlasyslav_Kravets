@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "API+Core",
+    "Projects": [
+      {
+        "Path": "src\\DronePatternsLab.Core\\DronePatternsLab.Core.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\DronePatternsLab.Api\\DronePatternsLab.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

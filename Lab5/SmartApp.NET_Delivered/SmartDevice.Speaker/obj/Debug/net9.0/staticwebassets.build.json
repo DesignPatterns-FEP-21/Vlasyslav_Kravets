@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "sIav5sDkfM5J6o6/dMOhFXY31IMVZzChAkK0YxZz3Hg=",
+  "Source": "SmartDevice.Speaker",
+  "BasePath": "_content/SmartDevice.Speaker",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

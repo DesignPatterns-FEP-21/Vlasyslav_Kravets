@@ -1,0 +1,15 @@
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/bin/Debug/net9.0/MiniDB
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/bin/Debug/net9.0/MiniDB.deps.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/bin/Debug/net9.0/MiniDB.runtimeconfig.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/bin/Debug/net9.0/MiniDB.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/bin/Debug/net9.0/MiniDB.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/MiniDB.GeneratedMSBuildEditorConfig.editorconfig
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/MiniDB.AssemblyInfoInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/MiniDB.AssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/MiniDB.csproj.CoreCompileInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/MiniDB.sourcelink.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/MiniDB.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/refint/MiniDB.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/MiniDB.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/MiniDB.genruntimeconfig.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab4/MiniDBSolution/src/MiniDB/obj/Debug/net9.0/ref/MiniDB.dll

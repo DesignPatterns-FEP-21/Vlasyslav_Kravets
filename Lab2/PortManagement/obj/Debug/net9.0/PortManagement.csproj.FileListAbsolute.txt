@@ -1,0 +1,15 @@
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/bin/Debug/net9.0/PortManagement
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/bin/Debug/net9.0/PortManagement.deps.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/bin/Debug/net9.0/PortManagement.runtimeconfig.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/bin/Debug/net9.0/PortManagement.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/bin/Debug/net9.0/PortManagement.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/PortManagement.GeneratedMSBuildEditorConfig.editorconfig
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/PortManagement.AssemblyInfoInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/PortManagement.AssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/PortManagement.csproj.CoreCompileInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/PortManagement.sourcelink.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/PortManagement.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/refint/PortManagement.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/PortManagement.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/PortManagement.genruntimeconfig.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab2/PortManagement/obj/Debug/net9.0/ref/PortManagement.dll

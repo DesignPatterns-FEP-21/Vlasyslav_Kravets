@@ -1,0 +1,23 @@
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/bin/Debug/net7.0/DronePatternsLab.Core.deps.json
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/bin/Debug/net7.0/DronePatternsLab.Core.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/bin/Debug/net7.0/DronePatternsLab.Core.pdb
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.AssemblyInfoInputs.cache
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.AssemblyInfo.cs
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.csproj.CoreCompileInputs.cache
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/refint/DronePatternsLab.Core.dll
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.pdb
+C:/Users/sqn/Downloads/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/ref/DronePatternsLab.Core.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/bin/Debug/net7.0/DronePatternsLab.Core.deps.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/bin/Debug/net7.0/DronePatternsLab.Core.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/bin/Debug/net7.0/DronePatternsLab.Core.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.AssemblyInfoInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.AssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.csproj.CoreCompileInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.sourcelink.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/refint/DronePatternsLab.Core.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/DronePatternsLab.Core.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Core/obj/Debug/net7.0/ref/DronePatternsLab.Core.dll

@@ -1,0 +1,148 @@
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://0.0.0.0:5002
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab5/SmartApp.NET_Delivered/SmartDevice.Speaker
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5002/status - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Status", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Status() on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker) in 39.6348ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5002/status - 200 - application/json;+charset=utf-8 115.4195ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5002/volume/59 - - 0
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.SetVolume (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "SetVolume", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult SetVolume(Int32) on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType3`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.SetVolume (SmartDevice.Speaker) in 18.0388ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.SetVolume (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5002/volume/59 - 200 - application/json;+charset=utf-8 41.2479ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5002/status - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Status", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Status() on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker) in 0.578ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5002/status - 200 - application/json;+charset=utf-8 5.2767ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5002/power/off - - 0
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Power (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Power", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Power(System.String) on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Power (SmartDevice.Speaker) in 33.0773ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Power (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5002/power/off - 200 - application/json;+charset=utf-8 38.8968ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5002/status - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Status", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Status() on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker) in 0.4294ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5002/status - 200 - application/json;+charset=utf-8 0.7917ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5002/power/on - - 0
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Power (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Power", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Power(System.String) on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Power (SmartDevice.Speaker) in 1.6357ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Power (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5002/power/on - 200 - application/json;+charset=utf-8 2.6807ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5002/status - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Status", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Status() on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker) in 0.2021ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5002/status - 200 - application/json;+charset=utf-8 0.7423ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5002/status - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Status", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Status() on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker) in 0.2485ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5002/status - 200 - application/json;+charset=utf-8 0.6068ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5002/status - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Status", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Status() on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker) in 0.6817ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5002/status - 200 - application/json;+charset=utf-8 1.5580ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5002/status - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Status", controller = "Speaker"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Status() on controller SmartDevice.Speaker.Controllers.SpeakerController (SmartDevice.Speaker).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker) in 3.6237ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'SmartDevice.Speaker.Controllers.SpeakerController.Status (SmartDevice.Speaker)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5002/status - 200 - application/json;+charset=utf-8 9.8176ms

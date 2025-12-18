@@ -1,0 +1,15 @@
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/bin/Debug/net9.0/Lab3_Patterns
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/bin/Debug/net9.0/Lab3_Patterns.deps.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/bin/Debug/net9.0/Lab3_Patterns.runtimeconfig.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/bin/Debug/net9.0/Lab3_Patterns.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/bin/Debug/net9.0/Lab3_Patterns.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/Lab3_Patterns.GeneratedMSBuildEditorConfig.editorconfig
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/Lab3_Patterns.AssemblyInfoInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/Lab3_Patterns.AssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/Lab3_Patterns.csproj.CoreCompileInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/Lab3_Patterns.sourcelink.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/Lab3_Patterns.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/refint/Lab3_Patterns.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/Lab3_Patterns.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/Lab3_Patterns.genruntimeconfig.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab3/Lab3_Patterns/obj/Debug/net9.0/ref/Lab3_Patterns.dll

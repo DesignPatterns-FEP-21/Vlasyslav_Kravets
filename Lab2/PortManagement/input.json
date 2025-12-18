@@ -1,0 +1,61 @@
+[
+  {
+    "action": "create_port",
+    "id": 0,
+    "latitude": 100.0,
+    "longitude": 200.0
+  },
+  {
+    "action": "create_port",
+    "id": 1,
+    "latitude": 150.0,
+    "longitude": 250.0
+  },
+  {
+    "action": "create_ship",
+    "id": 0,
+    "port_id": 0,
+    "total_weight_capacity": 10000,
+    "max_all_containers": 5,
+    "max_heavy_containers": 3,
+    "max_refrigerated_containers": 2,
+    "max_liquid_containers": 2,
+    "fuel_consumption_per_km": 0.5
+  },
+  {
+    "action": "refuel_ship",
+    "ship_id": 0,
+    "amount": 10000000
+  },
+  {
+    "action": "create_container",
+    "id": 0,
+    "weight": 2000
+  },
+  {
+    "action": "create_container",
+    "id": 1,
+    "weight": 5000,
+    "type": "R"
+  },
+  {
+    "action": "load_container",
+    "ship_id": 0,
+    "container_id": 0
+  },
+  {
+    "action": "load_container",
+    "ship_id": 0,
+    "container_id": 1
+  },
+  {
+    "action": "sail_ship",
+    "ship_id": 0, 
+    "destination_port_id": 1
+  },
+  {
+    "action": "unload_container",
+    "ship_id": 0,
+    "container_id": 1
+  }
+]

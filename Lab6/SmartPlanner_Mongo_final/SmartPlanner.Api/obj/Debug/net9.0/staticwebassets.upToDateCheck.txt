@@ -1,0 +1,4 @@
+wwwroot\index.html
+wwwroot\styles.css
+C:\Users\sqn\Downloads\SmartPlanner_Mongo_final\SmartPlanner.Api\wwwroot\styles.css
+C:\Users\sqn\Downloads\SmartPlanner_Mongo_final\SmartPlanner.Api\wwwroot\index.html

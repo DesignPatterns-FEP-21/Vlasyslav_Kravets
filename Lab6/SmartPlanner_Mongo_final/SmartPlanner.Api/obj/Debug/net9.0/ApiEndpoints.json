@@ -1,0 +1,87 @@
+[
+  {
+    "ContainingType": "SmartPlanner.Api.Controllers.PlannerController",
+    "Method": "GetCurrent",
+    "RelativePath": "api/Planner/current/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartPlanner.Api.Controllers.PlannerController",
+    "Method": "History",
+    "RelativePath": "api/Planner/history/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartPlanner.Api.Controllers.PlannerController",
+    "Method": "Refresh",
+    "RelativePath": "api/Planner/refresh/{userId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartPlanner.Api.Controllers.PreferencesController",
+    "Method": "Get",
+    "RelativePath": "api/Preferences/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartPlanner.Api.Controllers.PreferencesController",
+    "Method": "Upsert",
+    "RelativePath": "api/Preferences/{userId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "pref",
+        "Type": "SmartPlanner.Api.Domain.Models.UserPreference",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

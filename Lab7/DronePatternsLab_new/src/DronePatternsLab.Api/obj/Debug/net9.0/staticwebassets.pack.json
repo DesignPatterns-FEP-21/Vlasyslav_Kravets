@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/app.js",
+      "PackagePath": "staticwebassets/app.js"
+    },
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab7/DronePatternsLab_new/src/DronePatternsLab.Api/wwwroot/style.css",
+      "PackagePath": "staticwebassets/style.css"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.DronePatternsLab.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.DronePatternsLab.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.DronePatternsLab.Api.props",
+      "PackagePath": "build\\DronePatternsLab.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.DronePatternsLab.Api.props",
+      "PackagePath": "buildMultiTargeting\\DronePatternsLab.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.DronePatternsLab.Api.props",
+      "PackagePath": "buildTransitive\\DronePatternsLab.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

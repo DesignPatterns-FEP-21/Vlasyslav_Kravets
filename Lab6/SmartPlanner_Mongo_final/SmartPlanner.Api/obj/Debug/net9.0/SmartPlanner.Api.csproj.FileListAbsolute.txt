@@ -1,0 +1,128 @@
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.csproj.AssemblyReference.cache
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/rpswa.dswa.cache.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.AssemblyInfoInputs.cache
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.AssemblyInfo.cs
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.csproj.CoreCompileInputs.cache
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.MvcApplicationPartsAssemblyInfo.cs
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/appsettings.Development.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/appsettings.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.staticwebassets.runtime.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.staticwebassets.endpoints.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.exe
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.deps.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.runtimeconfig.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.pdb
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/AWSSDK.Core.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/AWSSDK.SecurityToken.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/DnsClient.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Microsoft.OpenApi.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/MongoDB.Bson.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/MongoDB.Driver.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/MongoDB.Driver.Core.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/MongoDB.Libmongocrypt.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.AspNetCore.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Extensions.Hosting.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Extensions.Logging.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Formatting.Compact.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Settings.Configuration.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Sinks.Console.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Sinks.Debug.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Sinks.File.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SharpCompress.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Snappier.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/ZstdSharp.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/runtimes/linux/native/libmongocrypt.so
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/runtimes/osx/native/libmongocrypt.dylib
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/runtimes/win/native/mongocrypt.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/rjimswa.dswa.cache.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/scopedcss/bundle/SmartPlanner.Api.styles.css
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/whz5qf5heu-uawg14yd7i.gz
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/f36n29hx2k-ypmjdqt753.gz
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.build.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.build.json.cache
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.development.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.upToDateCheck.txt
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPla.11659455.Up2Date
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/refint/SmartPlanner.Api.dll
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.pdb
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.genruntimeconfig.cache
+C:/Users/sqn/Downloads/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/ref/SmartPlanner.Api.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/appsettings.Development.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/appsettings.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.staticwebassets.runtime.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.staticwebassets.endpoints.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.deps.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.runtimeconfig.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SmartPlanner.Api.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/AWSSDK.Core.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/AWSSDK.SecurityToken.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/DnsClient.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/MongoDB.Bson.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/MongoDB.Driver.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/MongoDB.Driver.Core.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/MongoDB.Libmongocrypt.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.AspNetCore.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Extensions.Hosting.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Extensions.Logging.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Formatting.Compact.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Settings.Configuration.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Sinks.Console.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Sinks.Debug.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Serilog.Sinks.File.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/SharpCompress.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Snappier.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/ZstdSharp.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/runtimes/linux/native/libmongocrypt.so
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/runtimes/osx/native/libmongocrypt.dylib
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/bin/Debug/net9.0/runtimes/win/native/mongocrypt.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.csproj.AssemblyReference.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.GeneratedMSBuildEditorConfig.editorconfig
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.AssemblyInfoInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.AssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.csproj.CoreCompileInputs.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.MvcApplicationPartsAssemblyInfo.cs
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.MvcApplicationPartsAssemblyInfo.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.sourcelink.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/scopedcss/bundle/SmartPlanner.Api.styles.css
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8sy5l3g2vd-5ipweew5fc.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/m87qftubrp-5ipweew5fc.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/8gilqeazhe-5ipweew5fc.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/yh33korlcb-5ipweew5fc.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/whz5qf5heu-vmh9emiepm.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/bos8qd9qpg-ahtp7yljjg.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/compressed/f36n29hx2k-gjjm0u3kom.gz
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.build.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.development.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets/msbuild.SmartPlanner.Api.Microsoft.AspNetCore.StaticWebAssets.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets/msbuild.SmartPlanner.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets/msbuild.build.SmartPlanner.Api.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.SmartPlanner.Api.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.SmartPlanner.Api.props
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/staticwebassets.pack.json
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPla.11659455.Up2Date
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/refint/SmartPlanner.Api.dll
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.pdb
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/SmartPlanner.Api.genruntimeconfig.cache
+/home/vladyslav/Документи/ЛНУ(3 сем)/Патерни проектування/Lab6/SmartPlanner_Mongo_final/SmartPlanner.Api/obj/Debug/net9.0/ref/SmartPlanner.Api.dll
